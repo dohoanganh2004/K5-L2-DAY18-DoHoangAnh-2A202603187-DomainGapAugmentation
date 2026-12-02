@@ -1,0 +1,16 @@
+{
+  "note": "Từ thu3, chỉ lấy ảnh synthetic ban ngày không sương vì ảnh thật đều chụp ban ngày, kỳ vọng synthetic sát domain thật hơn.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

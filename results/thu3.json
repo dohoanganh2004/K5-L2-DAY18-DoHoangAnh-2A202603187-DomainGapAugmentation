@@ -1,0 +1,80 @@
+{
+  "name": "thu3",
+  "seed": 0,
+  "config": {
+    "note": "Thêm lật ngang (fliplr 0.5) vào thu2 vì xe và người xuất hiện ở cả hai bên đường, kỳ vọng tăng AP50 thật.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 79,
+  "labels": "c4cf12e30daf",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 31,
+        "tp": 15,
+        "fp": 5,
+        "ap50": 60.8,
+        "recall": 48.4,
+        "precision": 75.0
+      },
+      "car": {
+        "support": 102,
+        "tp": 65,
+        "fp": 14,
+        "ap50": 73.0,
+        "recall": 63.7,
+        "precision": 82.3
+      },
+      "all": {
+        "support": 133,
+        "tp": 80,
+        "fp": 19,
+        "ap50": 66.9,
+        "recall": 60.2,
+        "precision": 80.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

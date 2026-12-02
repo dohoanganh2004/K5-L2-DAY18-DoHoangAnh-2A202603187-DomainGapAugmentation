@@ -1,0 +1,18 @@
+{
+  "note": "Thay FDA bằng histogram matching vì FDA tạo vệt màu loang ở ảnh đêm và sương, kỳ vọng giữ được lợi ích chuyển màu mà ít nhiễu hơn.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "style": "hist",
+    "apply_to": "synth"
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
